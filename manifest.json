@@ -1,0 +1,12 @@
+{
+  "name": "Ethos Content Reviewer",
+  "id": "1653124796934027970",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": ["https://api.anthropic.com", "*"],
+    "reasoning": "Calls Claude API to review copy against Ethos content guidelines."
+  }
+}
